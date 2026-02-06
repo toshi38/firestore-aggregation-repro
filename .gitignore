@@ -1,0 +1,11 @@
+# Go binary
+firestore-aggregation-repro
+
+# Terraform
+tf/.terraform/
+tf/.terraform.lock.hcl
+tf/terraform.tfstate
+tf/terraform.tfstate.backup
+
+# OS
+.DS_Store
